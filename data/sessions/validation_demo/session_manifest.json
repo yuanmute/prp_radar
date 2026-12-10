@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "session_id": "validation_demo",
+  "description": "离线模拟雷达-相机采集会话",
+  "time_unit": "nanosecond",
+  "streams": {
+    "camera": {
+      "frames_file": "camera/camera_frames.csv",
+      "match_timestamp_column": "source_timestamp_ns"
+    },
+    "radar": {
+      "cycles_file": "radar/radar_cycles.csv",
+      "targets_file": "radar/radar_targets.csv",
+      "match_timestamp_column": "source_timestamp_ns"
+    }
+  },
+  "clock_anchors_file": "clock_anchors.csv"
+}

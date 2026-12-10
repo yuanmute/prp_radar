@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+.env
+*.avi
+archive/
+vendor/tools/
+.claude/
+data/raw/radar_logs/20250714_153938_radar_log.csv

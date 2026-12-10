@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "camera_frame_count": 295,
+  "matched_frame_count": 290,
+  "unmatched_frame_count": 5,
+  "match_rate": 0.983051,
+  "mean_abs_delta_ms": 22.298867,
+  "median_abs_delta_ms": 33.333286,
+  "p95_abs_delta_ms": 33.333418,
+  "max_abs_delta_ms": 33.333432,
+  "simulation_reference": {
+    "mean_abs_delta_ms": 22.298867,
+    "p95_abs_delta_ms": 33.333418,
+    "max_abs_delta_ms": 33.333432
+  },
+  "status_counts": {
+    "matched": 290,
+    "outside_tolerance": 5,
+    "no_radar": 0
+  },
+  "clock_model": {
+    "radar_reference_ns": 1700000000080000000,
+    "camera_reference_ns": 1700000000000000000,
+    "scale": 0.9998800143982721,
+    "anchor_count": 10,
+    "reference_offset_ms": -80.0,
+    "drift_ppm": -119.985602
+  },
+  "session_id": "validation_demo",
+  "configuration": {
+    "max_delta_ms": 60.0,
+    "window_ms": 100.0,
+    "clock_anchors_enabled": true,
+    "camera_timestamp_column": "source_timestamp_ns",
+    "radar_timestamp_column": "source_timestamp_ns"
+  }
+}

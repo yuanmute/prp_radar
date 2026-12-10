@@ -1,0 +1,5 @@
+# Offline alignment and simulation use only the Python standard library.
+# These packages are needed for camera calibration and YOLO detection.
+opencv-python
+numpy
+ultralytics

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <rect x="0" y="0" width="210" height="297" fill="white"/>
+
+  <!-- A4 printable checkerboard.
+       OpenCV inner corners: 9 x 6
+       Physical square size: 18 mm
+       Board squares: 10 columns x 7 rows
+       Print at 100% scale / actual size. -->
+
+  <g id="checkerboard" transform="translate(15,45)">
+    <rect x="0" y="0" width="180" height="126" fill="white" stroke="black" stroke-width="0.2"/>
+    <rect x="0" y="0" width="18" height="18" fill="black"/>
+    <rect x="36" y="0" width="18" height="18" fill="black"/>
+    <rect x="72" y="0" width="18" height="18" fill="black"/>
+    <rect x="108" y="0" width="18" height="18" fill="black"/>
+    <rect x="144" y="0" width="18" height="18" fill="black"/>
+    <rect x="18" y="18" width="18" height="18" fill="black"/>
+    <rect x="54" y="18" width="18" height="18" fill="black"/>
+    <rect x="90" y="18" width="18" height="18" fill="black"/>
+    <rect x="126" y="18" width="18" height="18" fill="black"/>
+    <rect x="162" y="18" width="18" height="18" fill="black"/>
+    <rect x="0" y="36" width="18" height="18" fill="black"/>
+    <rect x="36" y="36" width="18" height="18" fill="black"/>
+    <rect x="72" y="36" width="18" height="18" fill="black"/>
+    <rect x="108" y="36" width="18" height="18" fill="black"/>
+    <rect x="144" y="36" width="18" height="18" fill="black"/>
+    <rect x="18" y="54" width="18" height="18" fill="black"/>
+    <rect x="54" y="54" width="18" height="18" fill="black"/>
+    <rect x="90" y="54" width="18" height="18" fill="black"/>
+    <rect x="126" y="54" width="18" height="18" fill="black"/>
+    <rect x="162" y="54" width="18" height="18" fill="black"/>
+    <rect x="0" y="72" width="18" height="18" fill="black"/>
+    <rect x="36" y="72" width="18" height="18" fill="black"/>
+    <rect x="72" y="72" width="18" height="18" fill="black"/>
+    <rect x="108" y="72" width="18" height="18" fill="black"/>
+    <rect x="144" y="72" width="18" height="18" fill="black"/>
+    <rect x="18" y="90" width="18" height="18" fill="black"/>
+    <rect x="54" y="90" width="18" height="18" fill="black"/>
+    <rect x="90" y="90" width="18" height="18" fill="black"/>
+    <rect x="126" y="90" width="18" height="18" fill="black"/>
+    <rect x="162" y="90" width="18" height="18" fill="black"/>
+    <rect x="0" y="108" width="18" height="18" fill="black"/>
+    <rect x="36" y="108" width="18" height="18" fill="black"/>
+    <rect x="72" y="108" width="18" height="18" fill="black"/>
+    <rect x="108" y="108" width="18" height="18" fill="black"/>
+    <rect x="144" y="108" width="18" height="18" fill="black"/>
+  </g>
+
+  <g id="print-check" fill="black" font-family="Arial, Helvetica, sans-serif">
+    <text x="15" y="190" font-size="5">OpenCV inner corners: 9 x 6</text>
+    <text x="15" y="198" font-size="5">Square size: 18 mm. Print at 100% / actual size. Do not use "fit to page".</text>
+    <text x="15" y="206" font-size="5">After printing, verify this scale bar is exactly 100 mm.</text>
+    <rect x="15" y="214" width="100" height="4" fill="none" stroke="black" stroke-width="0.3"/>
+    <line x1="15" y1="211" x2="15" y2="221" stroke="black" stroke-width="0.3"/>
+    <line x1="115" y1="211" x2="115" y2="221" stroke="black" stroke-width="0.3"/>
+    <text x="58" y="226" font-size="5">100 mm</text>
+  </g>
+</svg>

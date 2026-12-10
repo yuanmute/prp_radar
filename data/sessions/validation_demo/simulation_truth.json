@@ -1,0 +1,7 @@
+{
+  "radar_clock_offset_ms": 80.0,
+  "radar_clock_drift_ppm": 120.0,
+  "camera_frame_count": 295,
+  "radar_cycle_count": 99,
+  "radar_target_count": 297
+}
